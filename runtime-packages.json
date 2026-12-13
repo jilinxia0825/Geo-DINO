@@ -1,0 +1,578 @@
+[
+  {
+    "name": "absl-py",
+    "version": "2.3.1"
+  },
+  {
+    "name": "addict",
+    "version": "2.4.0"
+  },
+  {
+    "name": "affine",
+    "version": "2.4.0"
+  },
+  {
+    "name": "aliyun-python-sdk-core",
+    "version": "2.16.0"
+  },
+  {
+    "name": "aliyun-python-sdk-kms",
+    "version": "2.16.5"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.7.0"
+  },
+  {
+    "name": "attrs",
+    "version": "25.3.0"
+  },
+  {
+    "name": "awscli",
+    "version": "1.38.38"
+  },
+  {
+    "name": "blis",
+    "version": "0.7.11"
+  },
+  {
+    "name": "botocore",
+    "version": "1.37.38"
+  },
+  {
+    "name": "Brotli",
+    "version": "1.0.9"
+  },
+  {
+    "name": "cachetools",
+    "version": "5.5.2"
+  },
+  {
+    "name": "catalogue",
+    "version": "2.0.10"
+  },
+  {
+    "name": "certifi",
+    "version": "2024.8.30"
+  },
+  {
+    "name": "cffi",
+    "version": "1.17.1"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.3.2"
+  },
+  {
+    "name": "click",
+    "version": "8.1.8"
+  },
+  {
+    "name": "click-plugins",
+    "version": "1.1.1.2"
+  },
+  {
+    "name": "cligj",
+    "version": "0.7.2"
+  },
+  {
+    "name": "cloudpathlib",
+    "version": "0.20.0"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6"
+  },
+  {
+    "name": "confection",
+    "version": "0.1.5"
+  },
+  {
+    "name": "contourpy",
+    "version": "1.1.1"
+  },
+  {
+    "name": "crcmod",
+    "version": "1.7"
+  },
+  {
+    "name": "cryptography",
+    "version": "46.0.3"
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1"
+  },
+  {
+    "name": "cymem",
+    "version": "2.0.11"
+  },
+  {
+    "name": "Cython",
+    "version": "3.2.3"
+  },
+  {
+    "name": "docutils",
+    "version": "0.19"
+  },
+  {
+    "name": "en-core-web-sm",
+    "version": "3.7.1"
+  },
+  {
+    "name": "fairscale",
+    "version": "0.4.13"
+  },
+  {
+    "name": "filelock",
+    "version": "3.14.0"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.57.0"
+  },
+  {
+    "name": "fsspec",
+    "version": "2025.3.0"
+  },
+  {
+    "name": "ftfy",
+    "version": "6.2.3"
+  },
+  {
+    "name": "future",
+    "version": "1.0.0"
+  },
+  {
+    "name": "google-auth",
+    "version": "2.45.0"
+  },
+  {
+    "name": "google-auth-oauthlib",
+    "version": "1.0.0"
+  },
+  {
+    "name": "grpcio",
+    "version": "1.70.0"
+  },
+  {
+    "name": "hf-xet",
+    "version": "1.2.0"
+  },
+  {
+    "name": "huggingface-hub",
+    "version": "0.36.0"
+  },
+  {
+    "name": "idna",
+    "version": "3.7"
+  },
+  {
+    "name": "imagesize",
+    "version": "1.4.1"
+  },
+  {
+    "name": "importlib_metadata",
+    "version": "8.5.0"
+  },
+  {
+    "name": "importlib_resources",
+    "version": "6.4.5"
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6"
+  },
+  {
+    "name": "jmespath",
+    "version": "0.10.0"
+  },
+  {
+    "name": "joblib",
+    "version": "1.4.2"
+  },
+  {
+    "name": "jsonlines",
+    "version": "4.0.0"
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.4.7"
+  },
+  {
+    "name": "langcodes",
+    "version": "3.4.1"
+  },
+  {
+    "name": "language_data",
+    "version": "1.4.0"
+  },
+  {
+    "name": "marisa-trie",
+    "version": "1.2.1"
+  },
+  {
+    "name": "Markdown",
+    "version": "3.7"
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "3.0.0"
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "2.1.5"
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.7.5"
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2"
+  },
+  {
+    "name": "mkl-fft",
+    "version": "1.3.8"
+  },
+  {
+    "name": "mkl-random",
+    "version": "1.2.4"
+  },
+  {
+    "name": "mkl-service",
+    "version": "2.4.0"
+  },
+  {
+    "name": "mmcv",
+    "version": "2.1.0"
+  },
+  {
+    "name": "mmdet",
+    "version": "3.3.0"
+  },
+  {
+    "name": "mmengine",
+    "version": "0.10.7"
+  },
+  {
+    "name": "model-index",
+    "version": "0.1.11"
+  },
+  {
+    "name": "murmurhash",
+    "version": "1.0.15"
+  },
+  {
+    "name": "nltk",
+    "version": "3.9.1"
+  },
+  {
+    "name": "numpy",
+    "version": "1.23.5"
+  },
+  {
+    "name": "oauthlib",
+    "version": "3.3.1"
+  },
+  {
+    "name": "open_clip_torch",
+    "version": "2.32.0"
+  },
+  {
+    "name": "opencv-python",
+    "version": "4.12.0.88"
+  },
+  {
+    "name": "opendatalab",
+    "version": "0.0.10"
+  },
+  {
+    "name": "openmim",
+    "version": "0.3.9"
+  },
+  {
+    "name": "openxlab",
+    "version": "0.1.3"
+  },
+  {
+    "name": "ordered-set",
+    "version": "4.1.0"
+  },
+  {
+    "name": "oss2",
+    "version": "2.17.0"
+  },
+  {
+    "name": "packaging",
+    "version": "24.2"
+  },
+  {
+    "name": "pandas",
+    "version": "2.0.3"
+  },
+  {
+    "name": "pillow",
+    "version": "10.4.0"
+  },
+  {
+    "name": "pip",
+    "version": "24.2"
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.3.6"
+  },
+  {
+    "name": "preshed",
+    "version": "3.0.12"
+  },
+  {
+    "name": "protobuf",
+    "version": "5.29.5"
+  },
+  {
+    "name": "pyasn1",
+    "version": "0.6.1"
+  },
+  {
+    "name": "pyasn1_modules",
+    "version": "0.4.2"
+  },
+  {
+    "name": "pycocoevalcap",
+    "version": "1.2"
+  },
+  {
+    "name": "pycocotools",
+    "version": "2.0.7"
+  },
+  {
+    "name": "pycparser",
+    "version": "2.23"
+  },
+  {
+    "name": "pycryptodome",
+    "version": "3.23.0"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.10.6"
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.27.2"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.19.2"
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.1.4"
+  },
+  {
+    "name": "PySocks",
+    "version": "1.7.1"
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0"
+  },
+  {
+    "name": "pytz",
+    "version": "2023.4"
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3"
+  },
+  {
+    "name": "rasterio",
+    "version": "1.3.11"
+  },
+  {
+    "name": "regex",
+    "version": "2024.11.6"
+  },
+  {
+    "name": "requests",
+    "version": "2.28.2"
+  },
+  {
+    "name": "requests-oauthlib",
+    "version": "2.0.0"
+  },
+  {
+    "name": "rich",
+    "version": "13.4.2"
+  },
+  {
+    "name": "rsa",
+    "version": "4.7.2"
+  },
+  {
+    "name": "s3transfer",
+    "version": "0.11.5"
+  },
+  {
+    "name": "safetensors",
+    "version": "0.5.3"
+  },
+  {
+    "name": "scipy",
+    "version": "1.10.1"
+  },
+  {
+    "name": "screen",
+    "version": "1.0.1"
+  },
+  {
+    "name": "setuptools",
+    "version": "60.2.0"
+  },
+  {
+    "name": "shapely",
+    "version": "2.0.7"
+  },
+  {
+    "name": "shellingham",
+    "version": "1.5.4"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0"
+  },
+  {
+    "name": "smart_open",
+    "version": "7.3.1"
+  },
+  {
+    "name": "snuggs",
+    "version": "1.4.7"
+  },
+  {
+    "name": "spacy",
+    "version": "3.7.5"
+  },
+  {
+    "name": "spacy-legacy",
+    "version": "3.0.12"
+  },
+  {
+    "name": "spacy-loggers",
+    "version": "1.0.5"
+  },
+  {
+    "name": "srsly",
+    "version": "2.4.8"
+  },
+  {
+    "name": "tabulate",
+    "version": "0.9.0"
+  },
+  {
+    "name": "tensorboard",
+    "version": "2.14.0"
+  },
+  {
+    "name": "tensorboard-data-server",
+    "version": "0.7.2"
+  },
+  {
+    "name": "termcolor",
+    "version": "2.4.0"
+  },
+  {
+    "name": "terminaltables",
+    "version": "3.1.10"
+  },
+  {
+    "name": "thinc",
+    "version": "8.2.5"
+  },
+  {
+    "name": "timm",
+    "version": "1.0.22"
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.20.3"
+  },
+  {
+    "name": "tomli",
+    "version": "2.3.0"
+  },
+  {
+    "name": "torch",
+    "version": "1.13.0"
+  },
+  {
+    "name": "torchaudio",
+    "version": "0.13.0"
+  },
+  {
+    "name": "torchvision",
+    "version": "0.14.0"
+  },
+  {
+    "name": "tqdm",
+    "version": "4.65.2"
+  },
+  {
+    "name": "transformers",
+    "version": "4.46.3"
+  },
+  {
+    "name": "typer",
+    "version": "0.20.1"
+  },
+  {
+    "name": "typer-slim",
+    "version": "0.20.1"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.13.2"
+  },
+  {
+    "name": "tzdata",
+    "version": "2025.3"
+  },
+  {
+    "name": "urllib3",
+    "version": "1.26.20"
+  },
+  {
+    "name": "wasabi",
+    "version": "1.1.3"
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.2.14"
+  },
+  {
+    "name": "weasel",
+    "version": "0.4.3"
+  },
+  {
+    "name": "Werkzeug",
+    "version": "3.0.6"
+  },
+  {
+    "name": "wheel",
+    "version": "0.44.0"
+  },
+  {
+    "name": "wrapt",
+    "version": "2.0.1"
+  },
+  {
+    "name": "yapf",
+    "version": "0.43.0"
+  },
+  {
+    "name": "zipp",
+    "version": "3.20.2"
+  }
+]

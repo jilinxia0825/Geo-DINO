@@ -1,0 +1,8 @@
+{
+  "model_version": "0.1.0",
+  "checkpoint": "geodino_v1.pth",
+  "sha256": "89f8bd8297e392e5c26ff20b20c5b495d10c0465fd1a69dd9640aca34877770f",
+  "size_bytes": 692533587,
+  "state_entries": 908,
+  "original_sha256": "265b6b0d01fa15311bb7367700c062934727d8522d7c5f8786f5709c5dd5a364"
+}

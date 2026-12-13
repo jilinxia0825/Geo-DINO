@@ -1,0 +1,42 @@
+[
+  {
+    "name": "building",
+    "image": "examples/building.png",
+    "dataset": "DIOR",
+    "source_filename": "07050.jpg",
+    "prompt": "building .",
+    "merge_label": "building",
+    "score_threshold": 0.3,
+    "nms_iou_threshold": 0.5
+  },
+  {
+    "name": "car",
+    "image": "examples/car.png",
+    "dataset": "GLHBridge",
+    "source_filename": "t-321__1024__11264___3072.png",
+    "prompt": "car .",
+    "merge_label": "car",
+    "score_threshold": 0.3,
+    "nms_iou_threshold": 0.5
+  },
+  {
+    "name": "plane",
+    "image": "examples/plane.png",
+    "dataset": "GLHBridge",
+    "source_filename": "t-234__1024__15360___11776.png",
+    "prompt": "plane . airplane . aircraft . fixed wing aircraft .",
+    "merge_label": "plane",
+    "score_threshold": 0.3,
+    "nms_iou_threshold": 0.5
+  },
+  {
+    "name": "ship",
+    "image": "examples/ship.png",
+    "dataset": "GLHBridge",
+    "source_filename": "t-855__1024__1024___6144.png",
+    "prompt": "ship . vessel .",
+    "merge_label": "ship",
+    "score_threshold": 0.3,
+    "nms_iou_threshold": 0.5
+  }
+]

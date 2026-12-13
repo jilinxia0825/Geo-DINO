@@ -1,0 +1,25 @@
+{
+  "model_version": "0.1.0",
+  "compiled_modules": 53,
+  "unit_tests": 6,
+  "integration_cases_per_stage": 7,
+  "stages": [
+    "standalone",
+    "binary",
+    "portable",
+    "fresh_archive"
+  ],
+  "max_observed_box_difference": 0.0,
+  "max_observed_score_difference": 0.0,
+  "native_cli_examples": 4,
+  "invalid_cli_inputs": 3,
+  "docker_tested": false,
+  "cross_machine_tested": false,
+  "download_parts": 3,
+  "archive_bytes": 4160337668,
+  "paper_title": "Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling",
+  "download_parts_verified": true,
+  "fresh_archive_acceptance": true,
+  "cli_empty_output": true,
+  "reference_native_libraries_loaded": 0
+}
