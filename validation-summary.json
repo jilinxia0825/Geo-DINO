@@ -24,6 +24,8 @@
   "wsl2_hardware_tested": false,
   "archive_checksums_verified": true,
   "fresh_archive_acceptance": true,
-  "archive_bytes": 4160431701,
-  "download_parts": 3
+  "archive_bytes": 4160432080,
+  "download_parts": 3,
+  "ci_file_hashes_verified": true,
+  "ci_candidate_files": 41881
 }
