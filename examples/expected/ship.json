@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "model_version": "0.1.0",
+  "model_version": "0.1.1",
   "image": "ship.png",
   "width": 1024,
   "height": 1024,
@@ -12,12 +12,12 @@
   "merge_label": "ship",
   "score_threshold": 0.3,
   "nms_iou_threshold": 0.5,
-  "nms_method": "class-aware envelope IoU",
+  "nms_method": "class-aware rotated IoU",
   "coordinate_system": "original image pixels",
   "bbox_format": "x1,y1,x2,y2,x3,y3,x4,y4",
-  "count": 141,
-  "load_seconds": 7.279,
-  "inference_seconds": 5.224,
+  "count": 145,
+  "load_seconds": 4.838,
+  "inference_seconds": 1.11,
   "peak_allocated_mib": 1129.9,
   "instances": [
     {
@@ -603,6 +603,21 @@
       ],
       "score": 0.663059,
       "label": 1,
+      "category": "ship"
+    },
+    {
+      "bbox": [
+        808.1,
+        405.41,
+        812.48,
+        396.96,
+        759.86,
+        369.68,
+        755.48,
+        378.13
+      ],
+      "score": 0.661343,
+      "label": 0,
       "category": "ship"
     },
     {
@@ -1297,6 +1312,21 @@
     },
     {
       "bbox": [
+        437.09,
+        259.42,
+        431.5,
+        254.69,
+        411.19,
+        278.7,
+        416.78,
+        283.42
+      ],
+      "score": 0.489014,
+      "label": 0,
+      "category": "ship"
+    },
+    {
+      "bbox": [
         741.25,
         323.32,
         745.39,
@@ -1502,6 +1532,21 @@
         312.97
       ],
       "score": 0.432678,
+      "label": 0,
+      "category": "ship"
+    },
+    {
+      "bbox": [
+        462.84,
+        271.27,
+        468.53,
+        266.02,
+        439.1,
+        234.1,
+        433.41,
+        239.34
+      ],
+      "score": 0.430385,
       "label": 0,
       "category": "ship"
     },
@@ -1772,6 +1817,21 @@
         519.84
       ],
       "score": 0.375231,
+      "label": 0,
+      "category": "ship"
+    },
+    {
+      "bbox": [
+        729.95,
+        468.28,
+        724.02,
+        465.04,
+        710.01,
+        490.7,
+        715.94,
+        493.94
+      ],
+      "score": 0.372303,
       "label": 0,
       "category": "ship"
     },

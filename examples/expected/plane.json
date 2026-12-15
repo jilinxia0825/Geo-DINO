@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "model_version": "0.1.0",
+  "model_version": "0.1.1",
   "image": "plane.png",
   "width": 1024,
   "height": 1024,
@@ -14,12 +14,12 @@
   "merge_label": "plane",
   "score_threshold": 0.3,
   "nms_iou_threshold": 0.5,
-  "nms_method": "class-aware envelope IoU",
+  "nms_method": "class-aware rotated IoU",
   "coordinate_system": "original image pixels",
   "bbox_format": "x1,y1,x2,y2,x3,y3,x4,y4",
   "count": 16,
-  "load_seconds": 7.226,
-  "inference_seconds": 5.209,
+  "load_seconds": 4.906,
+  "inference_seconds": 1.151,
   "peak_allocated_mib": 1139.6,
   "instances": [
     {

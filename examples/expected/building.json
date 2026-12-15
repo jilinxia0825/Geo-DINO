@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "model_version": "0.1.0",
+  "model_version": "0.1.1",
   "image": "building.png",
   "width": 800,
   "height": 800,
@@ -11,12 +11,12 @@
   "merge_label": "building",
   "score_threshold": 0.3,
   "nms_iou_threshold": 0.5,
-  "nms_method": "class-aware envelope IoU",
+  "nms_method": "class-aware rotated IoU",
   "coordinate_system": "original image pixels",
   "bbox_format": "x1,y1,x2,y2,x3,y3,x4,y4",
   "count": 286,
-  "load_seconds": 7.085,
-  "inference_seconds": 5.133,
+  "load_seconds": 5.043,
+  "inference_seconds": 1.119,
   "peak_allocated_mib": 945.5,
   "instances": [
     {
@@ -3036,21 +3036,6 @@
     },
     {
       "bbox": [
-        384.89,
-        110.92,
-        328.64,
-        94.66,
-        290.54,
-        226.46,
-        346.8,
-        242.72
-      ],
-      "score": 0.361097,
-      "label": 0,
-      "category": "building"
-    },
-    {
-      "bbox": [
         6.12,
         305.6,
         -1.02,
@@ -3781,6 +3766,21 @@
         343.81
       ],
       "score": 0.324047,
+      "label": 0,
+      "category": "building"
+    },
+    {
+      "bbox": [
+        136.24,
+        178.77,
+        103.57,
+        174.72,
+        98.45,
+        216.0,
+        131.12,
+        220.05
+      ],
+      "score": 0.323613,
       "label": 0,
       "category": "building"
     },

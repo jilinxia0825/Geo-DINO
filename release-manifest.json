@@ -1,22 +1,22 @@
 {
-  "version": "0.1.0",
-  "archive": "geodino-v0.1.0-linux-x86_64.tar.gz",
-  "size_bytes": 4160337668,
+  "version": "0.1.1",
+  "archive": "geodino-v0.1.1-linux-x86_64.tar.gz",
+  "size_bytes": 4160431701,
   "parts": [
     {
-      "name": "geodino-v0.1.0-linux-x86_64.tar.gz.part00",
+      "name": "geodino-v0.1.1-linux-x86_64.tar.gz.part00",
       "size_bytes": 1610612736,
-      "sha256": "b54c8b7a9d0651aaedabb70e780cee9e752e104c648d628dc89255ad378d5600"
+      "sha256": "53842f589ce4819ae874ffc00ee27ae186e505aa6f34249a7095efe6e15d5ee4"
     },
     {
-      "name": "geodino-v0.1.0-linux-x86_64.tar.gz.part01",
+      "name": "geodino-v0.1.1-linux-x86_64.tar.gz.part01",
       "size_bytes": 1610612736,
-      "sha256": "fbc08e55f27ca344c346eb199c8a9eaf43f590bed761b111436b03ff1ece902f"
+      "sha256": "66282fa26d59a8cef2f79edf9241ce35fcdcbc60ecb8d71bc4640cfe85af3a0b"
     },
     {
-      "name": "geodino-v0.1.0-linux-x86_64.tar.gz.part02",
-      "size_bytes": 939112196,
-      "sha256": "d930d33c86dd3e653c3e9ce33ae134b1a3854d62e3fadde9400dbee1aa1316e2"
+      "name": "geodino-v0.1.1-linux-x86_64.tar.gz.part02",
+      "size_bytes": 939206229,
+      "sha256": "5ffca484b72b501cb5bb6a269d7f84983084c4c4c7876a5414091fc251468192"
     }
   ]
 }

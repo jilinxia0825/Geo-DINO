@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "model_version": "0.1.0",
+  "model_version": "0.1.1",
   "image": "car.png",
   "width": 1024,
   "height": 1024,
@@ -11,12 +11,12 @@
   "merge_label": "car",
   "score_threshold": 0.3,
   "nms_iou_threshold": 0.5,
-  "nms_method": "class-aware envelope IoU",
+  "nms_method": "class-aware rotated IoU",
   "coordinate_system": "original image pixels",
   "bbox_format": "x1,y1,x2,y2,x3,y3,x4,y4",
-  "count": 475,
-  "load_seconds": 7.229,
-  "inference_seconds": 5.2,
+  "count": 479,
+  "load_seconds": 4.955,
+  "inference_seconds": 1.18,
   "peak_allocated_mib": 1129.3,
   "instances": [
     {
@@ -5271,6 +5271,21 @@
     },
     {
       "bbox": [
+        703.93,
+        658.2,
+        704.99,
+        652.74,
+        693.6,
+        650.53,
+        692.54,
+        655.99
+      ],
+      "score": 0.460871,
+      "label": 0,
+      "category": "car"
+    },
+    {
+      "bbox": [
         72.6,
         791.55,
         75.43,
@@ -5581,6 +5596,21 @@
         831.61
       ],
       "score": 0.438361,
+      "label": 0,
+      "category": "car"
+    },
+    {
+      "bbox": [
+        650.57,
+        524.86,
+        646.1,
+        520.83,
+        637.97,
+        529.84,
+        642.43,
+        533.87
+      ],
+      "score": 0.434446,
       "label": 0,
       "category": "car"
     },
@@ -6681,6 +6711,21 @@
     },
     {
       "bbox": [
+        203.04,
+        197.25,
+        198.06,
+        193.47,
+        191.25,
+        202.46,
+        196.24,
+        206.23
+      ],
+      "score": 0.342502,
+      "label": 0,
+      "category": "car"
+    },
+    {
+      "bbox": [
         845.37,
         312.54,
         851.47,
@@ -7021,6 +7066,21 @@
         907.22
       ],
       "score": 0.309956,
+      "label": 0,
+      "category": "car"
+    },
+    {
+      "bbox": [
+        381.15,
+        962.44,
+        377.43,
+        955.85,
+        365.83,
+        962.38,
+        369.55,
+        968.98
+      ],
+      "score": 0.309317,
       "label": 0,
       "category": "car"
     },

@@ -7,7 +7,8 @@
     "prompt": "building .",
     "merge_label": "building",
     "score_threshold": 0.3,
-    "nms_iou_threshold": 0.5
+    "nms_iou_threshold": 0.5,
+    "nms_method": "class-aware rotated IoU"
   },
   {
     "name": "car",
@@ -17,7 +18,8 @@
     "prompt": "car .",
     "merge_label": "car",
     "score_threshold": 0.3,
-    "nms_iou_threshold": 0.5
+    "nms_iou_threshold": 0.5,
+    "nms_method": "class-aware rotated IoU"
   },
   {
     "name": "plane",
@@ -27,7 +29,8 @@
     "prompt": "plane . airplane . aircraft . fixed wing aircraft .",
     "merge_label": "plane",
     "score_threshold": 0.3,
-    "nms_iou_threshold": 0.5
+    "nms_iou_threshold": 0.5,
+    "nms_method": "class-aware rotated IoU"
   },
   {
     "name": "ship",
@@ -37,6 +40,7 @@
     "prompt": "ship . vessel .",
     "merge_label": "ship",
     "score_threshold": 0.3,
-    "nms_iou_threshold": 0.5
+    "nms_iou_threshold": 0.5,
+    "nms_method": "class-aware rotated IoU"
   }
 ]
