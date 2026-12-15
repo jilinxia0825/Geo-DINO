@@ -12,7 +12,7 @@ The author list and paper/arXiv link will be added when available. This page doc
 
 ![GeoDINO oriented detection examples](assets/examples.jpg)
 
-The examples cover buildings, cars, aircraft and ships. Input images are unannotated originals selected from DIOR and GLHBridge. Boxes shown here are predictions from the released checkpoint, not ground-truth annotations. These examples are qualitative demonstrations and do not establish zero-shot performance or benchmark accuracy.
+The examples cover buildings, cars, aircraft and ships. Input images are unannotated originals selected from DIOR and GLHBridge. Boxes shown here are predictions from the released checkpoint, not ground-truth annotations. 
 
 | Input | Dataset | Prompt | Optional merged label |
 | --- | --- | --- | --- |
