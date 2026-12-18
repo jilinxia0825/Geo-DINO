@@ -4,6 +4,8 @@
 
 **Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling**
 
+论文接收后，我们将在本仓库公开 GeoDINO 源码。
+
 GeoDINO 根据英文类别提示词，在遥感影像中检测目标并输出旋转框。发布包已包含 Python、推理依赖和模型权重，解压后即可在本地离线推理。
 
 **欢迎使用自己的影像尝试 GeoDINO！**

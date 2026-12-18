@@ -4,6 +4,8 @@
 
 **Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling**
 
+We will release the GeoDINO source code here once the paper is accepted.
+
 GeoDINO detects oriented objects in remote sensing images using English category prompts. Download the offline package to run inference locally; Python, dependencies and model weights are included.
 
 **You are welcome to try GeoDINO on your own images!**
