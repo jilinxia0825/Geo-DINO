@@ -18,16 +18,21 @@ Examples of building, car, aircraft and ship detection on DIOR and GLHBridge ima
 
 Use **Linux x86_64 or Windows with WSL2**, an NVIDIA GPU and a working NVIDIA driver. Allow 20 GiB of disk space. No separate Python, Conda or CUDA toolkit installation is needed. For Windows setup, see [Windows / WSL2](INSTALL.md#windows--wsl2).
 
-Download all three `geodino-v0.1.1-linux-x86_64.tar.gz.part*` files and `SHA256SUMS` from [Releases](https://github.com/jilinxia0825/Geo-DINO/releases/tag/v0.1.1) into one folder. In a Linux or WSL terminal, run:
+Download `part00`, `part01`, `part02` and `SHA256SUMS` from [Releases](https://github.com/jilinxia0825/Geo-DINO/releases/tag/v0.1.1) into one folder. Verify the files in that folder using a Linux or WSL terminal.
 
 ```bash
 sha256sum -c SHA256SUMS
+```
+
+Once all three parts report `OK`, extract the package and run the car example.
+
+```bash
 cat geodino-v0.1.1-linux-x86_64.tar.gz.part* | tar -xz
 cd geodino-linux-x86_64
 ./geodino --image examples/car.png --prompt "car ." --output output/car
 ```
 
-The checksum command verifies that the downloads are complete; each part should report `OK`. Results are saved as `output/car/prediction.png` and `output/car/prediction.json`.
+Results are saved as `output/car/prediction.png` and `output/car/prediction.json`.
 
 ## Try your own image
 

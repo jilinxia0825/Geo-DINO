@@ -34,13 +34,15 @@ Use WSL2 to run the Linux package on Windows 11 or an up-to-date Windows 10 syst
 
    If the command is not found, try `/usr/lib/wsl/lib/nvidia-smi`. WSL uses the Windows NVIDIA driver; do not install a Linux NVIDIA display driver inside WSL.
 
-5. Continue with the download commands below **inside Ubuntu**. Extract into your Linux home directory, such as `~/geodino-downloads`. Windows files are available under `/mnt/c/`; for example, `C:\Users\Alice\Pictures\scene.png` becomes `/mnt/c/Users/Alice/Pictures/scene.png`.
+5. If you download through a Windows browser, open a folder in the Ubuntu home directory from the **Ubuntu terminal**.
 
    ```bash
-   ./geodino --image "/mnt/c/Users/Alice/Pictures/scene.png" \
-     --prompt "ship ." --output output/scene
-   explorer.exe output/scene
+   mkdir -p ~/geodino-downloads
+   cd ~/geodino-downloads
+   explorer.exe .
    ```
+
+   Copy the four [release files](#download-and-extract) into this folder in File Explorer. Return to the same Ubuntu terminal to verify and extract them.
 
 Official setup references: [Microsoft CUDA in WSL](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl) and [NVIDIA WSL guide](https://docs.nvidia.com/cuda/wsl-user-guide/index.html).
 
@@ -74,10 +76,15 @@ do
 done
 ```
 
-Verify the download, then extract:
+In the folder containing all four files, verify the download.
 
 ```bash
 sha256sum -c SHA256SUMS
+```
+
+Once all three parts report `OK`, extract the package and check the version.
+
+```bash
 cat geodino-v0.1.1-linux-x86_64.tar.gz.part00 \
     geodino-v0.1.1-linux-x86_64.tar.gz.part01 \
     geodino-v0.1.1-linux-x86_64.tar.gz.part02 | tar -xz
@@ -85,7 +92,7 @@ cd geodino-linux-x86_64
 ./geodino --version
 ```
 
-All three checksums should report `OK`; the version should print `0.1.1`. Choose the final installation folder before first launch. To move an installation later, extract a fresh copy there.
+The version should print `0.1.1`. To move the installation after first launch, extract a fresh copy at the new location.
 
 GitHub's automatic “Source code” archives contain this homepage and examples. Download the three binary parts above to get the runnable model.
 
@@ -95,7 +102,13 @@ GitHub's automatic “Source code” archives contain this homepage and examples
 ./geodino --image examples/car.png --prompt "car ." --output output/car
 ```
 
-Open `output/car/prediction.png` for the overlay and `prediction.json` for categories, scores and four-corner coordinates. In WSL, `explorer.exe output/car` opens the results in Windows Explorer.
+Open `output/car/prediction.png` for the overlay and `prediction.json` for categories, scores and four-corner coordinates. In WSL, run `explorer.exe .` and open `output/car` in File Explorer.
+
+To detect ships in a Windows image at `C:\Images\scene.png`, use its WSL path.
+
+```bash
+./geodino --image "/mnt/c/Images/scene.png" --prompt "ship ." --output output/scene
+```
 
 Use `--image "/path/to/image.png"` for your own image. English category phrases are separated by periods, for example `"car . building ."`. For synonyms of one category, add `--merge-label`:
 

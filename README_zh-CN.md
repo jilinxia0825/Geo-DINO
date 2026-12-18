@@ -26,27 +26,38 @@ GeoDINO 根据英文类别提示词，在遥感影像中检测目标并输出旋
 wsl --install -d Ubuntu-22.04
 ```
 
-按提示重启，打开 Ubuntu 完成用户名和密码设置，并安装或更新 Windows 的 NVIDIA 显卡驱动。之后在 **Ubuntu 终端**中执行下方下载、解压和推理命令。完整步骤见 [Windows / WSL2 安装说明](INSTALL.md#windows--wsl2)。
+按提示重启，打开 Ubuntu 设置用户名和密码。确认 Windows 已安装 NVIDIA 驱动，然后在 **Ubuntu 终端**中运行以下命令。
+
+```bash
+nvidia-smi
+mkdir -p ~/geodino-downloads
+cd ~/geodino-downloads
+explorer.exe .
+```
+
+看到显卡信息后，把下方四个文件放进弹出的文件夹。保留这个 Ubuntu 终端，后续命令都在这里运行。遇到问题可查阅 [WSL2 安装说明](INSTALL.md#windows--wsl2)。
 
 ### 下载并解压
 
-在 [Releases](https://github.com/jilinxia0825/Geo-DINO/releases/tag/v0.1.1) 下载三个 `geodino-v0.1.1-linux-x86_64.tar.gz.part*` 分卷和 `SHA256SUMS`，放入同一文件夹。在 Linux 或 WSL 的 Ubuntu 终端中运行：
+从 [Releases](https://github.com/jilinxia0825/Geo-DINO/releases/tag/v0.1.1) 下载 `part00`、`part01`、`part02` 和 `SHA256SUMS`，在存放这四个文件的目录执行校验。
 
 ```bash
 sha256sum -c SHA256SUMS
+```
+
+三个分卷都显示 `OK` 后，解压并运行汽车检测示例。
+
+```bash
 cat geodino-v0.1.1-linux-x86_64.tar.gz.part* | tar -xz
 cd geodino-linux-x86_64
 ./geodino --image examples/car.png --prompt "car ." --output output/car
 ```
 
-`sha256sum` 用于检查下载文件是否完整，三个分卷都应显示 `OK`。运行后生成：
-
-- `output/car/prediction.png`：带旋转检测框的图片。
-- `output/car/prediction.json`：类别、置信度和框坐标。
+打开 `output/car/prediction.png` 查看旋转框，`prediction.json` 记录类别、置信度和坐标。在 WSL2 中运行 `explorer.exe .`，即可从资源管理器进入 `output/car`。
 
 ## 使用自己的影像
 
-支持 PNG、JPEG 和 8 位 RGB TIFF。英文类别之间用句点分隔：
+支持 PNG、JPEG 和 8 位 RGB TIFF。用句点分隔英文类别。Windows 路径 `C:\Images\scene.png` 在 WSL2 中写作 `/mnt/c/Images/scene.png`。
 
 ```bash
 ./geodino --image "/path/to/your_image.png" \
